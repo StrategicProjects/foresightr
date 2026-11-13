@@ -2,6 +2,8 @@
 
 ## foresightr 0.1.1
 
+CRAN release: 2026-10-13
+
 - The installation no longer runs a Rust binary to regenerate the R
   wrappers, which ship with the package: that step failed on CRAN’s
   Windows pretest.
